@@ -10,7 +10,7 @@ $CLANG_DIR/clang -cc1 \
  $CLANG_TUTOR_DIR/test/HelloWorld-basic.cpp
 ```
 
-/Applications/Xcode_12.5.0_fb.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/UIKit.framework
+/Applications/Xcode_12.5.0_##.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/UIKit.framework
 
 ```
 cd  Unzip the llvm directory
